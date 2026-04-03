@@ -12,7 +12,7 @@ The full system is not yet implemented.
 
 What is currently available:
 
-* A complete functional and technical specification (cahier des charges)
+* A complete functional and technical specification
 * A structured description of the data pipeline, architecture, and models
 * A Streamlit interface to explore the specifications
 
